@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.codeblvd",
+    "module": "turret-grader",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "turret-grader-0.1.1.jar",
+          "url": "turret-grader-0.1.1.jar",
+          "size": 81496,
+          "sha512": "f69fc1fa3b6c052580d91023d0c86d35b7f09b41611a982b74b99b0c7f6902449225d3e6581ccc481d9e4128d25646e3b4f38bfb266e108eca0f2a329d4697ec",
+          "sha256": "57b1bbc621a67181cca1b80c5dcd1873d933d2e61e15a712d77137dffefd4c6e",
+          "sha1": "9dddcf892a590ebcec9521ac1f42744369fed455",
+          "md5": "67e9c2da27e469516979b1b5a131591a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "turret-grader-0.1.1.jar",
+          "url": "turret-grader-0.1.1.jar",
+          "size": 81496,
+          "sha512": "f69fc1fa3b6c052580d91023d0c86d35b7f09b41611a982b74b99b0c7f6902449225d3e6581ccc481d9e4128d25646e3b4f38bfb266e108eca0f2a329d4697ec",
+          "sha256": "57b1bbc621a67181cca1b80c5dcd1873d933d2e61e15a712d77137dffefd4c6e",
+          "sha1": "9dddcf892a590ebcec9521ac1f42744369fed455",
+          "md5": "67e9c2da27e469516979b1b5a131591a"
+        }
+      ]
+    }
+  ]
+}
