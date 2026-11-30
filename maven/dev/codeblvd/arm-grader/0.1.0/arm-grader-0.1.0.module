@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.codeblvd",
+    "module": "arm-grader",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "arm-grader-0.1.0.jar",
+          "url": "arm-grader-0.1.0.jar",
+          "size": 78758,
+          "sha512": "124d2b95eed96bc54dfe08eaef0697a5f7d4c12a462f6a1d52c002706f26c5996859b9c9d0c01492cd6a0416316aaaf0731ed6995460962542769410eee4bd1b",
+          "sha256": "6a146521e51f32fa03de1545f7ac4fb84d3088c1398536f6802b60117f077398",
+          "sha1": "f2657c54e63cde2e97aaf49c1bba906aee18edc0",
+          "md5": "6bfe409a495c477ff1469a3478fc0e75"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "arm-grader-0.1.0.jar",
+          "url": "arm-grader-0.1.0.jar",
+          "size": 78758,
+          "sha512": "124d2b95eed96bc54dfe08eaef0697a5f7d4c12a462f6a1d52c002706f26c5996859b9c9d0c01492cd6a0416316aaaf0731ed6995460962542769410eee4bd1b",
+          "sha256": "6a146521e51f32fa03de1545f7ac4fb84d3088c1398536f6802b60117f077398",
+          "sha1": "f2657c54e63cde2e97aaf49c1bba906aee18edc0",
+          "md5": "6bfe409a495c477ff1469a3478fc0e75"
+        }
+      ]
+    }
+  ]
+}
