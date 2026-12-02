@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.codeblvd",
+    "module": "elevator-grader",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "elevator-grader-0.2.1.jar",
+          "url": "elevator-grader-0.2.1.jar",
+          "size": 78289,
+          "sha512": "4c573c28cfee94d0a61958558c7d562049f521217ef3e5fc2f225676c59a980006e0bc9a89fad727d43bc224dab46cc7d7d52a79abf76e5c1a1fcd2dc1049517",
+          "sha256": "a613fa719ac3113a8f7e63bcd7d2cfe57586bab499e77ed1b6d0ab1574d4038c",
+          "sha1": "20a43c430800f0b4647d5f6dbbeed685cc369faf",
+          "md5": "31a635768d15a24ebd15f02ff7fa27ba"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "elevator-grader-0.2.1.jar",
+          "url": "elevator-grader-0.2.1.jar",
+          "size": 78289,
+          "sha512": "4c573c28cfee94d0a61958558c7d562049f521217ef3e5fc2f225676c59a980006e0bc9a89fad727d43bc224dab46cc7d7d52a79abf76e5c1a1fcd2dc1049517",
+          "sha256": "a613fa719ac3113a8f7e63bcd7d2cfe57586bab499e77ed1b6d0ab1574d4038c",
+          "sha1": "20a43c430800f0b4647d5f6dbbeed685cc369faf",
+          "md5": "31a635768d15a24ebd15f02ff7fa27ba"
+        }
+      ]
+    }
+  ]
+}
