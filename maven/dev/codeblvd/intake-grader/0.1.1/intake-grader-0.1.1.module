@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.codeblvd",
+    "module": "intake-grader",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "intake-grader-0.1.1.jar",
+          "url": "intake-grader-0.1.1.jar",
+          "size": 84597,
+          "sha512": "57385da0cbfacc0944bfe0a867df203b08fc86e0a4b64eb3a184acb294cb936538af1fe6bf613891cbccb57985c7d99ee8f19e0fc8a1153a1b388ec6f44dfc9e",
+          "sha256": "65a4ae91a41b9dbd4a0c8d792c504e4beaa383aebfc7319b8354ec5131c70bad",
+          "sha1": "16c949940034d136da81251f0cd3c9609ed565b6",
+          "md5": "db6e4e7baee75bdede9d1e37f05421cc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "intake-grader-0.1.1.jar",
+          "url": "intake-grader-0.1.1.jar",
+          "size": 84597,
+          "sha512": "57385da0cbfacc0944bfe0a867df203b08fc86e0a4b64eb3a184acb294cb936538af1fe6bf613891cbccb57985c7d99ee8f19e0fc8a1153a1b388ec6f44dfc9e",
+          "sha256": "65a4ae91a41b9dbd4a0c8d792c504e4beaa383aebfc7319b8354ec5131c70bad",
+          "sha1": "16c949940034d136da81251f0cd3c9609ed565b6",
+          "md5": "db6e4e7baee75bdede9d1e37f05421cc"
+        }
+      ]
+    }
+  ]
+}
