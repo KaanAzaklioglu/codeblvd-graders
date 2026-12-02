@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.codeblvd",
+    "module": "shooter-grader",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "shooter-grader-0.1.1.jar",
+          "url": "shooter-grader-0.1.1.jar",
+          "size": 80330,
+          "sha512": "578f2430e2db6e898f4958dfc751a03119d3bc2e49e91b48a92c594310d2eef0fedc7b5c1d6ddb8a5ddec1115110f0ef9172764fc9fcc6e428840fc37ca79c8c",
+          "sha256": "2131d17afae74c679565120b19c55b03eba1b7661ec8b05340a0fe206aef7c38",
+          "sha1": "cb47adce69a454e9599a31d7d174cd2bba08ea5b",
+          "md5": "0e29161497a5a2df8adac09955888d1f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "shooter-grader-0.1.1.jar",
+          "url": "shooter-grader-0.1.1.jar",
+          "size": 80330,
+          "sha512": "578f2430e2db6e898f4958dfc751a03119d3bc2e49e91b48a92c594310d2eef0fedc7b5c1d6ddb8a5ddec1115110f0ef9172764fc9fcc6e428840fc37ca79c8c",
+          "sha256": "2131d17afae74c679565120b19c55b03eba1b7661ec8b05340a0fe206aef7c38",
+          "sha1": "cb47adce69a454e9599a31d7d174cd2bba08ea5b",
+          "md5": "0e29161497a5a2df8adac09955888d1f"
+        }
+      ]
+    }
+  ]
+}
